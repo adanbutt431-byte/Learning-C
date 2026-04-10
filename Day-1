@@ -1,0 +1,25 @@
+#include<stdio.h>
+#include<stdbool.h>
+int main() {
+    bool onORoff = true;
+    bool ondiscount = false;
+    bool isplaying = true;
+    if(onORoff) {
+        printf("You are online\n");
+    }
+    else {
+        printf("You are offline\n");
+    }
+    if(ondiscount) {
+        printf("This product is on Discount\n");
+    }
+    else {
+        printf("This product isn't on Discount\n");
+    }
+    if (isplaying) { 
+        printf("You are playing\n");
+    }
+    else {
+        printf("You aren't playing\n");
+    }
+}
